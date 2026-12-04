@@ -122,7 +122,8 @@ Spotify-Music-Analytics/
 │   └── spotify_cleaned.csv                          # Cleaned & feature-engineered Spotify dataset (32,833 rows)
 ├── Image/
 │   └── dashboard.png                                # Power BI dashboard preview screenshot
-├── PowerBI/                                         # Directory reserved for Power BI (.pbix) dashboard file
+├── PowerBI/
+│   └── Spotify_Music_Analytics.pbix                 # Interactive Power BI dashboard file
 ├── Presentation/
 │   └── Spotify_Music_Analytics_Presentation.pptx    # Project presentation slides
 ├── Python/
@@ -145,7 +146,8 @@ Spotify-Music-Analytics/
    ```bash
    pip install pandas numpy matplotlib seaborn jupyter
    ```
-3. **Explore the Notebook & Report**
+3. **Explore the Dashboard, Notebook & Report**
+   - Open `PowerBI/Spotify_Music_Analytics.pbix` in **Microsoft Power BI Desktop** and interact with the **Genre** and **Release Year** slicers.
    - Open `Python/Spotify_listening_behavior_analysis.ipynb` in Jupyter Notebook, VS Code, or Google Colab to run the cleaning and EDA steps.
    - View `report/Spotify_Music_Analytics_Report.pdf` and `Presentation/Spotify_Music_Analytics_Presentation.pptx` for the full analytical summary.
 
